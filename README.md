@@ -48,3 +48,10 @@ Para detalhes sobre a fundamentação teórica, referências bibliográficas e o
 * 📄 [**Acessar Relatório Completo (PDF)**](./Estudo-de-Caso-BV-Educa-Sthefany-Ferreira.pdf)
 
 > **Nota:** Os gráficos apresentados nos slides acima são reflexos diretos do dashboard construído no Looker Studio e Photoshop.
+>
+> ## Autora
+
+Feito por **Sthéfany Ferreira**, em transição para Engenharia de Dados.
+
+- LinkedIn: https://www.linkedin.com/in/sthefanycaf/
+- GitHub: https://github.com/SthefanyCAF
