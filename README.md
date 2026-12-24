@@ -36,9 +36,8 @@ O **BV Educa** foca em quatro pilares principais:
 Para este projeto, não apenas idealizei a proposta, mas realizei o ciclo completo de análise de dados:
 
 * **Extração e Limpeza:** Realizei o tratamento de bases de dados do **IBGE (2023)** e **Data Hackers (2024)**, focando na padronização de variáveis de gênero, renda e escolaridade.
-* **Análise Exploratória (EDA):** Investigação de correlações entre a falta de educação financeira básica e o índice de falência de pequenos negócios liderados por mulheres.
 * **Visualização de Dados:** Desenvolvi dashboards no **Looker Studio** para monitorar KPIs de impacto social e potencial de mercado, transformando números em narrativas visuais estratégicas.
-* **Insights Orientados a Dados:** A solução proposta (BV Educa) não é baseada em suposições, mas na lacuna identificada de que 34,4% das donas de negócios no Brasil operam com baixo suporte em gestão financeira.
+* **Insights Orientados a Dados:** Mulheres são 34,4% dos donos de negócios no Brasil (IBGE, 3º tri/2023), o que mostra espaço para ações de educação financeira.
 
 ---
 
