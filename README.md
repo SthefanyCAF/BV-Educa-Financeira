@@ -44,7 +44,9 @@ Para este projeto, não apenas idealizei a proposta, mas realizei o ciclo comple
 ## 📂 Documentação Completa
 Para detalhes sobre a fundamentação teórica, referências bibliográficas e o plano de ação detalhado:
 
-* 📄 [**Acessar Relatório Completo (PDF)**](./Estudo-de-Caso-BV-Educa-Sthefany-Ferreira.pdf)
+* 📄 [**Proposta**](./assets/proposta.png)
+* 📄 [**Cronograma e orçamento**](./assets/cronograma%2Bor%C3%A7amento.png)
+* 📄 [**Conclusão e fontes**](./assets/conclus%C3%A3o.png)
 
 > **Nota:** Os gráficos apresentados nos slides acima são reflexos diretos do dashboard construído no Looker Studio e Photoshop.
 >
